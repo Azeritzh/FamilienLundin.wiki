@@ -13,3 +13,6 @@ Other requirements:
 * Login
 * Verify familiy members (By invitation only)
 * (Overview)
+
+Research further:
+* Security
