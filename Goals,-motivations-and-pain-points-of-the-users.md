@@ -18,3 +18,4 @@ Want to connect with family members to:
      - Not all are connected online via social media (Not everyone is on facebook)
      - Not every family member has everyones phone number or email
 - Difficult to get in touch with all family members at once
+- Older family members find it difficult to use social media
