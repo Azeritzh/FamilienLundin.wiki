@@ -1,3 +1,5 @@
 Welcome to the FamilienLundin wiki!
 
-Here, all requirements for the website as well as the process will be documented.
+Here, the progress of making this family page will be documented.
+This includes a list of initial requirements and, in the future, a list of needed design components, tests, feedback etc.
+
